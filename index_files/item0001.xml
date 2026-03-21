@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?><ct:contentTypeSchema ct:_="" ma:_="" ma:contentTypeName="EC Document" ma:contentTypeID="0x010100A8C0FE432B00E948BF17A18F874DA90A00D7277BFB522B774B92A9E609239131CC" ma:contentTypeVersion="34" ma:contentTypeDescription="Create a new document in this library." ma:contentTypeScope="" ma:versionID="986bccbe709e32ec716c1e3f16dd86a4" xmlns:ct="http://schemas.microsoft.com/office/2006/metadata/contentType" xmlns:ma="http://schemas.microsoft.com/office/2006/metadata/properties/metaAttributes">
+<xsd:schema targetNamespace="http://schemas.microsoft.com/office/2006/metadata/properties" ma:root="true" ma:fieldsID="49ea5ef214197b240f0e27304feb45a2" ns2:_="" ns4:_="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:p="http://schemas.microsoft.com/office/2006/metadata/properties" xmlns:ns2="1e866f1f-0b21-41dc-b9cb-81167115ab19" xmlns:ns4="c1c27a6f-3295-4d53-88f7-dc2956bf7014">
+<xsd:import namespace="1e866f1f-0b21-41dc-b9cb-81167115ab19"/>
+<xsd:import namespace="c1c27a6f-3295-4d53-88f7-dc2956bf7014"/>
+<xsd:element name="properties">
+<xsd:complexType>
+<xsd:sequence>
+<xsd:element name="documentManagement">
+<xsd:complexType>
+<xsd:all>
+<xsd:element ref="ns2:ProgrGroup" minOccurs="0"/>
+<xsd:element ref="ns2:ProgrCategory" minOccurs="0"/>
+<xsd:element ref="ns2:Order1" minOccurs="0"/>
+<xsd:element ref="ns2:DocComments" minOccurs="0"/>
+<xsd:element ref="ns2:DocStatus" minOccurs="0"/>
+<xsd:element ref="ns2:DocPublProtocol" minOccurs="0"/>
+<xsd:element ref="ns2:DocInternalExternal" minOccurs="0"/>
+<xsd:element ref="ns2:ITcomments" minOccurs="0"/>
+<xsd:element ref="ns2:ITstatus" minOccurs="0"/>
+<xsd:element ref="ns2:SharedWithUsers" minOccurs="0"/>
+<xsd:element ref="ns2:SharedWithDetails" minOccurs="0"/>
+<xsd:element ref="ns4:MediaServiceMetadata" minOccurs="0"/>
+<xsd:element ref="ns4:MediaServiceFastMetadata" minOccurs="0"/>
+<xsd:element ref="ns4:MediaServiceSearchProperties" minOccurs="0"/>
+<xsd:element ref="ns4:MediaServiceObjectDetectorVersions" minOccurs="0"/>
+</xsd:all>
+</xsd:complexType>
+</xsd:element>
+</xsd:sequence>
+</xsd:complexType>
+</xsd:element>
+</xsd:schema>
+<xsd:schema targetNamespace="1e866f1f-0b21-41dc-b9cb-81167115ab19" elementFormDefault="qualified" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:dms="http://schemas.microsoft.com/office/2006/documentManagement/types" xmlns:pc="http://schemas.microsoft.com/office/infopath/2007/PartnerControls">
+<xsd:import namespace="http://schemas.microsoft.com/office/2006/documentManagement/types"/>
+<xsd:import namespace="http://schemas.microsoft.com/office/infopath/2007/PartnerControls"/>
+<xsd:element name="ProgrGroup" ma:index="1" nillable="true" ma:displayName="Programme Docs Group" ma:description="Needed for MGAs &amp; Programme Documents (MFF 2021-2027)" ma:format="Dropdown" ma:internalName="ProgrGroup" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:union memberTypes="dms:Text">
+<xsd:simpleType>
+<xsd:restriction base="dms:Choice">
+<xsd:enumeration value="00 CORPORATE MASTERFILES"/>
+<xsd:enumeration value="00 HEALTHCHECKS"/>
+<xsd:enumeration value="01 HORIZON and EURATOM"/>
+<xsd:enumeration value="02 RFCS"/>
+<xsd:enumeration value="03 DIGITAL EUROPE (DEP)"/>
+<xsd:enumeration value="04 DEFENCE (EDF, ASAP and EDIRPA)"/>
+<xsd:enumeration value="05 SPACE"/>
+<xsd:enumeration value="06 CEF"/>
+<xsd:enumeration value="07 I3"/>
+<xsd:enumeration value="07a ERDF-TA"/>
+<xsd:enumeration value="08 IMREG"/>
+<xsd:enumeration value="09 LIFE"/>
+<xsd:enumeration value="10 INNOVFUND"/>
+<xsd:enumeration value="11 RENEWFM"/>
+<xsd:enumeration value="11a JTM"/>
+<xsd:enumeration value="12 EMFAF"/>
+<xsd:enumeration value="13 AGRIP"/>
+<xsd:enumeration value="14 IMCAP"/>
+<xsd:enumeration value="15 SINGLE MARKET (SMP)"/>
+<xsd:enumeration value="15a BUSINESS CONSUMER SURVEYS (BCS)"/>
+<xsd:enumeration value="16 ERASMUS"/>
+<xsd:enumeration value="17 CREATIVE EUROPE"/>
+<xsd:enumeration value="18 EUROPEAN SOLIDARITY CORPS (ESC)"/>
+<xsd:enumeration value="19 CERV"/>
+<xsd:enumeration value="20 JUSTICE"/>
+<xsd:enumeration value="21 ESF and SOCPL"/>
+<xsd:enumeration value="22 EU4HEALTH"/>
+<xsd:enumeration value="23 AMIF, ISF and BMVI"/>
+<xsd:enumeration value="24 EU ANTI-FRAUD"/>
+<xsd:enumeration value="25 CUSTOMS and FISCALIS"/>
+<xsd:enumeration value="26 CCEI"/>
+<xsd:enumeration value="27 PERICLES"/>
+<xsd:enumeration value="28 TECHNICAL SUPPORT (TSI)"/>
+<xsd:enumeration value="29 UCPM"/>
+<xsd:enumeration value="30 HUMANITARIAN AID"/>
+<xsd:enumeration value="31 RELEX"/>
+<xsd:enumeration value="41 EUROPE DIRECT"/>
+<xsd:enumeration value="41 EUROPOL"/>
+<xsd:enumeration value="41 PPPA"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:union>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="ProgrCategory" ma:index="2" nillable="true" ma:displayName="Programme Docs Category" ma:description="Needed for MGAs &amp; Programme Documents (MFF 2021-2027)" ma:format="Dropdown" ma:internalName="ProgrCategory" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:union memberTypes="dms:Text">
+<xsd:simpleType>
+<xsd:restriction base="dms:Choice">
+<xsd:enumeration value="1. MGAs"/>
+<xsd:enumeration value="2. Programme guidance"/>
+<xsd:enumeration value="3. Customised reports &amp; forms"/>
+<xsd:enumeration value="5. Other"/>
+<xsd:enumeration value="6. xxx PUBLICATION FOLDERS"/>
+<xsd:enumeration value="7. xxxx DISCARDED DOCUMENTS"/>
+<xsd:enumeration value="7. xxxx DONE DOCUMENTS"/>
+<xsd:enumeration value="7. xxxx ORIGINAL DOCUMENTS"/>
+<xsd:enumeration value="1. PART C HEALTHCHECK"/>
+<xsd:enumeration value="2. MGA Annexes"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (HE application forms)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (HE evaluation forms)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (HE application forms 2026-2027)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (HE evaluation forms 2026-2027)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (ASAP)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (EDIRPA)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (aCEF-T)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (bCEF-E)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (cCEF-DIG)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (INNOVFUND AUCTIONS)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP COSME)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP CONS)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP COMP)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP FOOD)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP STAND)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP ESS)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (SMP SURV)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (ERASMUS JMO Schools Info Package)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (ECHE Certificate)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (ESC HUMAID Quality Label)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (ECHO Partnership Certificate)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (RELEX TWINNING)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (RELEX MOBAF)"/>
+<xsd:enumeration value="3. Customised reports &amp; forms (PPPA EACEA)"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:union>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="Order1" ma:index="3" nillable="true" ma:displayName="Order" ma:indexed="true" ma:internalName="Order1" ma:readOnly="false" ma:percentage="FALSE">
+<xsd:simpleType>
+<xsd:restriction base="dms:Number"/>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="DocComments" ma:index="4" nillable="true" ma:displayName="Doc Comments" ma:description="Needed for all Pages" ma:internalName="DocComments" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:restriction base="dms:Note"/>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="DocStatus" ma:index="5" nillable="true" ma:displayName="Doc Status" ma:description="Needed for all except GoFund Archive" ma:format="Dropdown" ma:internalName="DocStatus" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:union memberTypes="dms:Text">
+<xsd:simpleType>
+<xsd:restriction base="dms:Choice">
+<xsd:enumeration value="͏New"/>
+<xsd:enumeration value="New version"/>
+<xsd:enumeration value="Under validation"/>
+<xsd:enumeration value="Ready"/>
+<xsd:enumeration value="Ready for publication"/>
+<xsd:enumeration value="Published"/>
+<xsd:enumeration value="Wait"/>
+<xsd:enumeration value="n/a (backoffice document)"/>
+<xsd:enumeration value="old document"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:union>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="DocPublProtocol" ma:index="6" nillable="true" ma:displayName="Doc Publ. Protocol" ma:description="Needed for MGAs &amp; Programme Documents and Business Documents Management View" ma:format="Dropdown" ma:internalName="DocPublProtocol" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:union memberTypes="dms:Text">
+<xsd:simpleType>
+<xsd:restriction base="dms:Choice">
+<xsd:enumeration value="MGA2-1 MGAs"/>
+<xsd:enumeration value="CONTR1-1 Expert contracts"/>
+<xsd:enumeration value="GUID1-1 Business - External guidance"/>
+<xsd:enumeration value="GUID1-2 Business - Internal guidance"/>
+<xsd:enumeration value="GUID2-1 Programme tpl - External guidance"/>
+<xsd:enumeration value="GUID2-2 Programme tpl - Internal guidance"/>
+<xsd:enumeration value="TPL1-1 Business - Decisions"/>
+<xsd:enumeration value="TPL1-2 Business - Reports"/>
+<xsd:enumeration value="TPL1-3 Business - Letters"/>
+<xsd:enumeration value="TPL1-4 Business - Special (Portal)"/>
+<xsd:enumeration value="TPL1-5 Business - Special (GoFund)"/>
+<xsd:enumeration value="TPL2-1 Programme tpl - Call documents"/>
+<xsd:enumeration value="TPL2-2 Programme tpl - Application forms, etc"/>
+<xsd:enumeration value="TPL2-3 Programme tpl - Evaluation forms, etc"/>
+<xsd:enumeration value="TPL2-4 Programme tpl - DoAs"/>
+<xsd:enumeration value="TPL2-5 Programme tpl - Reporting forms, etc"/>
+<xsd:enumeration value="TPL2-6 Programme tpl - Audit templates"/>
+<xsd:enumeration value="TPL2-7 Programme tpl - Other"/>
+<xsd:enumeration value="Portal1-1 Terms &amp; Conditions"/>
+<xsd:enumeration value="Portal1-2 Privacy Statement"/>
+<xsd:enumeration value="Portal1-3 Glossary"/>
+<xsd:enumeration value="Portal1-4 Lists of expert names"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:union>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="DocInternalExternal" ma:index="7" nillable="true" ma:displayName="Doc Internal/External" ma:description="Needed for MGAs &amp; Programme Documents and Business Documentation Management View" ma:format="Dropdown" ma:internalName="DocInternalExternal" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:union memberTypes="dms:Text">
+<xsd:simpleType>
+<xsd:restriction base="dms:Choice">
+<xsd:enumeration value="Internal"/>
+<xsd:enumeration value="External"/>
+<xsd:enumeration value="Internal &amp; external"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:union>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="ITcomments" ma:index="8" nillable="true" ma:displayName="IT Comments" ma:description="Needed for MGAs &amp; Programme Documents and Business Documents Normal View" ma:internalName="ITcomments" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:restriction base="dms:Note">
+<xsd:maxLength value="255"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="ITstatus" ma:index="9" nillable="true" ma:displayName="IT Status" ma:description="Needed for MGAs &amp; Programme Documents and Business Documents Normal View" ma:format="Dropdown" ma:internalName="ITstatus" ma:readOnly="false">
+<xsd:simpleType>
+<xsd:union memberTypes="dms:Text">
+<xsd:simpleType>
+<xsd:restriction base="dms:Choice">
+<xsd:enumeration value="͏Wait"/>
+<xsd:enumeration value="Ready for IT"/>
+<xsd:enumeration value="IT implementation started"/>
+<xsd:enumeration value="IT implementation finished"/>
+<xsd:enumeration value="New version ready for IT"/>
+<xsd:enumeration value="n/a (no IT implementation)"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:union>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="SharedWithUsers" ma:index="18" nillable="true" ma:displayName="Shared With" ma:internalName="SharedWithUsers" ma:readOnly="true">
+<xsd:complexType>
+<xsd:complexContent>
+<xsd:extension base="dms:UserMulti">
+<xsd:sequence>
+<xsd:element name="UserInfo" minOccurs="0" maxOccurs="unbounded">
+<xsd:complexType>
+<xsd:sequence>
+<xsd:element name="DisplayName" type="xsd:string" minOccurs="0"/>
+<xsd:element name="AccountId" type="dms:UserId" minOccurs="0" nillable="true"/>
+<xsd:element name="AccountType" type="xsd:string" minOccurs="0"/>
+</xsd:sequence>
+</xsd:complexType>
+</xsd:element>
+</xsd:sequence>
+</xsd:extension>
+</xsd:complexContent>
+</xsd:complexType>
+</xsd:element>
+<xsd:element name="SharedWithDetails" ma:index="19" nillable="true" ma:displayName="Shared With Details" ma:internalName="SharedWithDetails" ma:readOnly="true">
+<xsd:simpleType>
+<xsd:restriction base="dms:Note">
+<xsd:maxLength value="255"/>
+</xsd:restriction>
+</xsd:simpleType>
+</xsd:element>
+</xsd:schema>
+<xsd:schema targetNamespace="c1c27a6f-3295-4d53-88f7-dc2956bf7014" elementFormDefault="qualified" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:dms="http://schemas.microsoft.com/office/2006/documentManagement/types" xmlns:pc="http://schemas.microsoft.com/office/infopath/2007/PartnerControls">
+<xsd:import namespace="http://schemas.microsoft.com/office/2006/documentManagement/types"/>
+<xsd:import namespace="http://schemas.microsoft.com/office/infopath/2007/PartnerControls"/>
+<xsd:element name="MediaServiceMetadata" ma:index="20" nillable="true" ma:displayName="MediaServiceMetadata" ma:hidden="true" ma:internalName="MediaServiceMetadata" ma:readOnly="true">
+<xsd:simpleType>
+<xsd:restriction base="dms:Note"/>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="MediaServiceFastMetadata" ma:index="21" nillable="true" ma:displayName="MediaServiceFastMetadata" ma:hidden="true" ma:internalName="MediaServiceFastMetadata" ma:readOnly="true">
+<xsd:simpleType>
+<xsd:restriction base="dms:Note"/>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="MediaServiceSearchProperties" ma:index="22" nillable="true" ma:displayName="MediaServiceSearchProperties" ma:hidden="true" ma:internalName="MediaServiceSearchProperties" ma:readOnly="true">
+<xsd:simpleType>
+<xsd:restriction base="dms:Note"/>
+</xsd:simpleType>
+</xsd:element>
+<xsd:element name="MediaServiceObjectDetectorVersions" ma:index="23" nillable="true" ma:displayName="MediaServiceObjectDetectorVersions" ma:description="" ma:hidden="true" ma:internalName="MediaServiceObjectDetectorVersions" ma:readOnly="true">
+<xsd:simpleType>
+<xsd:restriction base="dms:Text"/>
+</xsd:simpleType>
+</xsd:element>
+</xsd:schema>
+<xsd:schema targetNamespace="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" elementFormDefault="qualified" attributeFormDefault="unqualified" blockDefault="#all" xmlns="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:odoc="http://schemas.microsoft.com/internal/obd">
+<xsd:import namespace="http://purl.org/dc/elements/1.1/" schemaLocation="http://dublincore.org/schemas/xmls/qdc/2003/04/02/dc.xsd"/>
+<xsd:import namespace="http://purl.org/dc/terms/" schemaLocation="http://dublincore.org/schemas/xmls/qdc/2003/04/02/dcterms.xsd"/>
+<xsd:element name="coreProperties" type="CT_coreProperties"/>
+<xsd:complexType name="CT_coreProperties">
+<xsd:all>
+<xsd:element ref="dc:creator" minOccurs="0" maxOccurs="1" ma:index="17" ma:displayName="Author"/>
+<xsd:element ref="dcterms:created" minOccurs="0" maxOccurs="1"/>
+<xsd:element ref="dc:identifier" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="contentType" minOccurs="0" maxOccurs="1" type="xsd:string" ma:index="16" ma:displayName="Content Type"/>
+<xsd:element ref="dc:title" minOccurs="0" maxOccurs="1" ma:displayName="Title"/>
+<xsd:element ref="dc:subject" minOccurs="0" maxOccurs="1"/>
+<xsd:element ref="dc:description" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="keywords" minOccurs="0" maxOccurs="1" type="xsd:string"/>
+<xsd:element ref="dc:language" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="category" minOccurs="0" maxOccurs="1" type="xsd:string"/>
+<xsd:element name="version" minOccurs="0" maxOccurs="1" type="xsd:string"/>
+<xsd:element name="revision" minOccurs="0" maxOccurs="1" type="xsd:string">
+<xsd:annotation>
+<xsd:documentation>
+                        This value indicates the number of saves or revisions. The application is responsible for updating this value after each revision.
+                    </xsd:documentation>
+</xsd:annotation>
+</xsd:element>
+<xsd:element name="lastModifiedBy" minOccurs="0" maxOccurs="1" type="xsd:string"/>
+<xsd:element ref="dcterms:modified" minOccurs="0" maxOccurs="1"/>
+<xsd:element name="contentStatus" minOccurs="0" maxOccurs="1" type="xsd:string"/>
+</xsd:all>
+</xsd:complexType>
+</xsd:schema>
+<xs:schema targetNamespace="http://schemas.microsoft.com/office/infopath/2007/PartnerControls" elementFormDefault="qualified" attributeFormDefault="unqualified" xmlns:pc="http://schemas.microsoft.com/office/infopath/2007/PartnerControls" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+<xs:element name="Person">
+<xs:complexType>
+<xs:sequence>
+<xs:element ref="pc:DisplayName" minOccurs="0"></xs:element>
+<xs:element ref="pc:AccountId" minOccurs="0"></xs:element>
+<xs:element ref="pc:AccountType" minOccurs="0"></xs:element>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+<xs:element name="DisplayName" type="xs:string"></xs:element>
+<xs:element name="AccountId" type="xs:string"></xs:element>
+<xs:element name="AccountType" type="xs:string"></xs:element>
+<xs:element name="BDCAssociatedEntity">
+<xs:complexType>
+<xs:sequence>
+<xs:element ref="pc:BDCEntity" minOccurs="0" maxOccurs="unbounded"></xs:element>
+</xs:sequence>
+<xs:attribute ref="pc:EntityNamespace"></xs:attribute>
+<xs:attribute ref="pc:EntityName"></xs:attribute>
+<xs:attribute ref="pc:SystemInstanceName"></xs:attribute>
+<xs:attribute ref="pc:AssociationName"></xs:attribute>
+</xs:complexType>
+</xs:element>
+<xs:attribute name="EntityNamespace" type="xs:string"></xs:attribute>
+<xs:attribute name="EntityName" type="xs:string"></xs:attribute>
+<xs:attribute name="SystemInstanceName" type="xs:string"></xs:attribute>
+<xs:attribute name="AssociationName" type="xs:string"></xs:attribute>
+<xs:element name="BDCEntity">
+<xs:complexType>
+<xs:sequence>
+<xs:element ref="pc:EntityDisplayName" minOccurs="0"></xs:element>
+<xs:element ref="pc:EntityInstanceReference" minOccurs="0"></xs:element>
+<xs:element ref="pc:EntityId1" minOccurs="0"></xs:element>
+<xs:element ref="pc:EntityId2" minOccurs="0"></xs:element>
+<xs:element ref="pc:EntityId3" minOccurs="0"></xs:element>
+<xs:element ref="pc:EntityId4" minOccurs="0"></xs:element>
+<xs:element ref="pc:EntityId5" minOccurs="0"></xs:element>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+<xs:element name="EntityDisplayName" type="xs:string"></xs:element>
+<xs:element name="EntityInstanceReference" type="xs:string"></xs:element>
+<xs:element name="EntityId1" type="xs:string"></xs:element>
+<xs:element name="EntityId2" type="xs:string"></xs:element>
+<xs:element name="EntityId3" type="xs:string"></xs:element>
+<xs:element name="EntityId4" type="xs:string"></xs:element>
+<xs:element name="EntityId5" type="xs:string"></xs:element>
+<xs:element name="Terms">
+<xs:complexType>
+<xs:sequence>
+<xs:element ref="pc:TermInfo" minOccurs="0" maxOccurs="unbounded"></xs:element>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+<xs:element name="TermInfo">
+<xs:complexType>
+<xs:sequence>
+<xs:element ref="pc:TermName" minOccurs="0"></xs:element>
+<xs:element ref="pc:TermId" minOccurs="0"></xs:element>
+</xs:sequence>
+</xs:complexType>
+</xs:element>
+<xs:element name="TermName" type="xs:string"></xs:element>
+<xs:element name="TermId" type="xs:string"></xs:element>
+</xs:schema>
+</ct:contentTypeSchema>
